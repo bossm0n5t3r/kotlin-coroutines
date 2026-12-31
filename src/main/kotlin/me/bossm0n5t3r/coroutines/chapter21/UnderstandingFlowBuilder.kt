@@ -5,11 +5,11 @@ import kotlinx.coroutines.runBlocking
 
 fun main() = runBlocking {
     flow {
-            // 1
-            emit("A")
-            emit("B")
-            emit("C")
-        }
+        // 1
+        emit("A")
+        emit("B")
+        emit("C")
+    }
         .collect { value ->
             // 2
             println(value)

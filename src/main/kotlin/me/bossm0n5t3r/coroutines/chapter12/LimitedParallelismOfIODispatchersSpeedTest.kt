@@ -5,10 +5,9 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.launch
 
-suspend fun main() =
-    measureTimeMillis {
-            val dispatcher = Dispatchers.IO.limitedParallelism(100_000)
+suspend fun main() = measureTimeMillis {
+    val dispatcher = Dispatchers.IO.limitedParallelism(100_000)
 
-            coroutineScope { repeat(100_000) { launch(dispatcher) { Thread.sleep(1000) } } }
-        }
-        .let(::println) // 22989
+    coroutineScope { repeat(100_000) { launch(dispatcher) { Thread.sleep(1000) } } }
+}
+    .let(::println) // 22989

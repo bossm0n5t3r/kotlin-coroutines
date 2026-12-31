@@ -18,9 +18,9 @@ private suspend fun requestData2(): String {
 
 private suspend fun askMultipleForData(): String = coroutineScope {
     select {
-            async { requestData1() }.onAwait { it }
-            async { requestData2() }.onAwait { it }
-        }
+        async { requestData1() }.onAwait { it }
+        async { requestData2() }.onAwait { it }
+    }
         .also { coroutineContext.cancelChildren() }
 }
 

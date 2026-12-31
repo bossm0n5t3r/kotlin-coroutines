@@ -10,7 +10,7 @@ suspend fun main() = coroutineScope {
         launch {
             // or launch(Dispatchers.Default) {
             // To make it busy
-            List(1000) { Random.nextLong() }.maxOrNull()
+            val _ = List(1000) { Random.nextLong() }.maxOrNull()
 
             val threadName = Thread.currentThread().name
             println("Running on thread: $threadName")

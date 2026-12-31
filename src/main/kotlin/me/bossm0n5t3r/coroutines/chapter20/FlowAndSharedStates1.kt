@@ -14,7 +14,7 @@ private fun Flow<*>.counter() =
         collect {
             counter++
             // to make it busy for a while
-            List(100) { Random.nextLong() }.shuffled().sorted()
+            val _ = List(100) { Random.nextLong() }.shuffled().sorted()
             emit(counter)
         }
     }

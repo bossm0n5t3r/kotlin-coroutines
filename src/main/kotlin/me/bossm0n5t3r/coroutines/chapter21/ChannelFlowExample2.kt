@@ -22,7 +22,7 @@ class FakeUserApiInChannelFlowExample2 : UserApiInChannelFlowExample2 {
 }
 
 fun allUsersFlowInChannelFlowExample2(
-    api: UserApiInChannelFlowExample2
+    api: UserApiInChannelFlowExample2,
 ): Flow<UserInChannelFlowExample2> = channelFlow {
     var page = 0
     do {

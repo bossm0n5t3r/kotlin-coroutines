@@ -13,7 +13,7 @@ private fun Flow<*>.counter(): Flow<Int> {
     return this.map {
         counter++
         // to make it busy for a while
-        List(100) { Random.nextLong() }.shuffled().sorted()
+        val _ = List(100) { Random.nextLong() }.shuffled().sorted()
         counter
     }
 }

@@ -26,7 +26,7 @@ private class FakeUuidProviderContext(private val fakeUuid: String) : UuidProvid
 private suspend fun nextUuid(): String =
     checkNotNull(
             // coroutineContext[UuidProviderContext]
-            currentCoroutineContext()[UuidProviderContext]
+            currentCoroutineContext()[UuidProviderContext],
         ) {
             "UuidProviderContext not present"
         }

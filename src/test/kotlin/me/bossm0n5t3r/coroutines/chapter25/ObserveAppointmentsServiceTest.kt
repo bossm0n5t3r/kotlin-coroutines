@@ -38,7 +38,7 @@ class ObserveAppointmentsServiceTest {
                     AppointmentsUpdate(listOf(anAppointment1)),
                     AppointmentsUpdate(listOf(anAppointment2)),
                     AppointmentsConfirmed,
-                )
+                ),
             )
         val service = ObserveAppointmentsService(repo)
 
@@ -64,7 +64,7 @@ class ObserveAppointmentsServiceTest {
                     delay(1000)
                     emit(AppointmentsUpdate(listOf(anAppointment2)))
                     emit(AppointmentsUpdate(listOf(anAppointment1)))
-                }
+                },
             )
         val service = ObserveAppointmentsService(repo)
 
@@ -90,7 +90,7 @@ class ObserveAppointmentsServiceTest {
                 flow {
                     emit(AppointmentsUpdate(listOf(anAppointment1)))
                     throw ApiException(502, "Some message")
-                }
+                },
             )
         val service = ObserveAppointmentsService(repo)
 
@@ -119,7 +119,7 @@ class ObserveAppointmentsServiceTest {
                     } else {
                         throw someException
                     }
-                }
+                },
             )
         val service = ObserveAppointmentsService(repo)
 

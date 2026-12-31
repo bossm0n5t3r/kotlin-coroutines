@@ -1,11 +1,11 @@
 [versions]
-kotlin = "2.3.21"
+kotlin = "2.5.0"
 java = "25"
-ktfmt = "0.26.0"
+ktfmt = "0.29.0"
 kotlinx-coroutines = "1.11.0"
-projectreactor = "3.8.5"
+projectreactor = "3.9.1"
 assertj = "3.27.7"
-mockk = "1.14.11"
+mockk = "1.14.13"
 turbine = "1.2.1"
 
 [libraries]

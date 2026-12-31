@@ -19,7 +19,7 @@ suspend fun main() {
     println(
         users
             .distinctUntilChanged { prev, next -> prev.id == next.id || prev.name == next.name }
-            .toList()
+            .toList(),
     ) // [[1] Alex, [2] Bob]
     // [2] Bob was emitted,
     // because we compare to the previous emitted
